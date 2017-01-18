@@ -22,3 +22,22 @@ reverse_read_file_name|no| if you have paired-end sequences (*library_layout=pai
 reverse_read_file_checksum|no|You can calculate the checksum of the read files (e.g. using md5sum on linux) and provide them here. We can use the values to check the integrity of the files after the transfer.
 checksum_method|no|If your provide a checksum for any of your files, then it is **highly recommended** to provide the method you used (allowed values/methods: "MD5" or "SHA-256")
 
+# MIxS
+current version: [sample_template.csv](https://github.com/gfbio/molecular-submission-templates/blob/master/mixs_template.csv)
+
+The fields are not marked as mandatory or optional in the overview table below, because this mixs template consist of a generic, maximum-overlap field list between all environmental packages. This means, depending on the environment your samples originate from, some additional fields might be required. We prefer to handle this on a case-by-case basis for now in order to keep this template small.
+
+field name|description
+:---|:---
+sample title | the same title as you used in the sample template, so we can match the data. If you use the full template you don't have to repeat this column.
+investigation type | 
+environmental package | 
+collection date | in [ISO8601](https://en.wikipedia.org/wiki/ISO_8601) format, e.g. 2016-01-18
+geographic location (latitude) | The latitude in decimal degrees (WGS84).
+geographic location (longitude) | The latitude in decimal degrees (WGS84).
+geographic location (depth) | depth in meters
+geographic location (elevation) | elevation in meters
+geographic location (country and/or sea) | The country or sea (label from the INSDC list).
+environment (biome) | [EnvO](http://www.environmentontology.org) biome term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
+environment (material) | [EnvO](http://www.environmentontology.org) material term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
+environment (feature) | EnvO feature ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
