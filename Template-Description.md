@@ -14,7 +14,7 @@ sample_description|no|
 sequencing_platform|**yes**|The full name of the sequencing machine, e.g. "Illumina MiSeq".  Full list of available values will be provided ASAP.
 library_strategy|**yes**| e.g. 'AMPLICON' for community analysis with marker genes like 16S rRNA.  Full list of available values will be provided ASAP.
 library_source|**yes**| e.g. "METAGENOMIC" or "METATRANSCRIPTOMIC" for community based analyses. Full list of available values will be provided ASAP.
-library_selection|**yes**| e.g for amplicon studies, use ""
+library_selection|**yes**| e.g for amplicon studies, use "PCR"
 library_layout|**yes**| refers to whether the sequence reads are single-end or paired-end (allowed values: "single" or "paired").
 forward_read_file_name|**yes**| The complete filename for the forward read as you upload throught the input interface or make available through a file-sharing platform.
 forward_read_file_checksum|no| You can calculate the checksum of the read files (e.g. using md5sum on linux) and provide them here. We can use the values to check the integrity of the files after the transfer.
