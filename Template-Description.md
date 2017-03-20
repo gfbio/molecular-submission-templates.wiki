@@ -16,7 +16,7 @@ library_strategy|**yes**| e.g. 'AMPLICON' for community analysis with marker gen
 library_source|**yes**| e.g. "METAGENOMIC" or "METATRANSCRIPTOMIC" for community based analyses. Full list of available values will be provided ASAP.
 library_selection|**yes**| e.g for amplicon studies, use "PCR"
 library_layout|**yes**| refers to whether the sequence reads are single-end or paired-end (allowed values: "single" or "paired").
-nominal_length|**yes**| a single number denoting the expected insert size. This field is only relevant for paired-end sequencing, for single-end, please leave blank. See https://www.ebi.ac.uk/fg/annotare/help/seq_lib_spec.html) for more information.
+nominal_length|**yes (conditional)**| A single number denoting the expected insert size. This field is only mandatory for paired-end sequencing (i.e. the value of the **library_layout** column is ''paired''). See https://www.ebi.ac.uk/fg/annotare/help/seq_lib_spec.html) for more information.
 forward_read_file_name|**yes**| The complete filename for the forward read as you upload through the input interface or make available through a file-sharing platform.
 forward_read_file_checksum|no| You can calculate the checksum of the read files (e.g. using md5sum on linux) and provide them here. We can use the values to check the integrity of the files after the transfer.
 reverse_read_file_name|no| if you have paired-end sequences (*library_layout=paired*); then this field is mandatory
