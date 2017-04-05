@@ -31,8 +31,8 @@ The fields are not marked as mandatory or optional in the overview table below, 
 field name|description
 :---|:---
 sample title | the same title as you used in the sample template, so we can match the data. If you use the full template you don't have to repeat this column.
-investigation type | 
-environmental package | 
+investigation type | refers to the type of material you sequenced, the value is one of: eukaryote,bacteria_archaea,plasmid,virus,organelle,metagenome,mimarks-surve,mimarks-specimen. **Tip**: the correct value for amplicon studies is 'mimarks-survey'.
+environmental package | refers to the [MIxS environmental packages](http://gensc.org/mixs/) (e.g. 'water', 'sediment)
 collection date | in [ISO8601](https://en.wikipedia.org/wiki/ISO_8601) format, e.g. 2016-01-18
 geographic location (latitude) | The latitude in decimal degrees (WGS84).
 geographic location (longitude) | The latitude in decimal degrees (WGS84).
