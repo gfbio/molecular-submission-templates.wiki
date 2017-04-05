@@ -1,7 +1,7 @@
 # General
 * All templates are comma separated (CSV) and all fields are quoted using double quotes (")
 * There are currently three templates - **samples**, **mixs**, and **full** (combination of the previous two). The samples template refers to general information about the samples (title, taxonomy, sequencing procedure), while the **mixs** template refers to metadata according to the [MIxS community standard](http://gensc.org/mixs/).
-
+* **IMPORTANT** You can start a submission via GFBio with only the mandatory fields and then we can help you figure out the correct values for the rest.
 
 # Sample
 current version: [sample_template.csv](https://github.com/gfbio/molecular-submission-templates/blob/master/sample_template.csv)
