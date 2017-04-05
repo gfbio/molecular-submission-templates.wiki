@@ -1,7 +1,9 @@
 # General
 * All templates are comma separated (CSV) and all fields are quoted using double quotes (")
 * There are currently three templates - **samples**, **mixs**, and **full** (combination of the previous two). The samples template refers to general information about the samples (title, taxonomy, sequencing procedure), while the **mixs** template refers to metadata according to the [MIxS community standard](http://gensc.org/mixs/).
-* **IMPORTANT** You can start a submission via GFBio with only the mandatory fields and then we can help you figure out the correct values for the rest.
+* **IMPORTANT**
+   * You can start a submission via GFBio with only the mandatory fields and then we can help you figure out the correct values for the rest.
+   * You can add any further columns of relevant data **at the end** of any template.
 
 # Sample
 current version: [sample_template.csv](https://github.com/gfbio/molecular-submission-templates/blob/master/sample_template.csv)
@@ -37,7 +39,8 @@ collection date | in [ISO8601](https://en.wikipedia.org/wiki/ISO_8601) format, e
 geographic location (latitude) | The latitude in decimal degrees (WGS84).
 geographic location (longitude) | The latitude in decimal degrees (WGS84).
 geographic location (depth) | depth in meters
-geographic location (elevation) | elevation in meters
+geographic location (elevation) | elevation in meters, e.g. if your sample was taken atop a mountain; if you want to express the distance from the surface to the bottom of a water body, use "total depth water column"
+total depth water column | E.g. distance from sea surface to the sea floor.
 geographic location (country and/or sea) | The country or sea (label from the INSDC list).
 environment (biome) | [EnvO](http://www.environmentontology.org) biome term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
 environment (material) | [EnvO](http://www.environmentontology.org) material term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
