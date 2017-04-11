@@ -42,6 +42,6 @@ geographic location (depth) | depth in meters
 geographic location (elevation) | elevation in meters, e.g. if your sample was taken atop a mountain; if you want to express the distance from the surface to the bottom of a water body, use "total depth water column"
 total depth water column | E.g. distance from sea surface to the sea floor.
 geographic location (country and/or sea) | The country or sea (label from the INSDC list).
-environment (biome) | [EnvO](http://www.environmentontology.org) biome term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
-environment (material) | [EnvO](http://www.environmentontology.org) material term ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
-environment (feature) | EnvO feature ([browse EnvO](http://ols.wordvis.com/ont=ENVO))
+environment (biome) | [EnvO](http://www.environmentontology.org) biome term ([browse EnvO](https://www.ebi.ac.uk/ols/search?q=biome&ontology=envo))
+environment (material) | [EnvO](http://www.environmentontology.org) material term ([browse EnvO](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_00010483))
+environment (feature) | EnvO feature ([browse EnvO](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_00002297))
