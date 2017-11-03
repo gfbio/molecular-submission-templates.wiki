@@ -33,8 +33,8 @@ collection date|no | in [ISO8601](https://en.wikipedia.org/wiki/ISO_8601) format
 geographic location (latitude)|no | The latitude in decimal degrees (WGS84), e.g. '32.4567'.
 geographic location (longitude)|no | The latitude in decimal degrees (WGS84), e.g. '111.0034'.
 geographic location (depth)|no | Depth in meters (do not include the unit).
-geographic location (elevation)|no | Elevation in meters, e.g. if your sample was taken atop a mountain. If you want to express the distance from the surface to the bottom of a water body, use "total depth water column".
-total depth water column|no | Distance from the water surface to the bottom in meters (do not include the unit).
+geographic location (elevation)|no | Elevation in meters, e.g. if your sample was taken atop a mountain. If you want to express the distance from the surface to the bottom of a water body, use "total depth of water column".
+total depth of water column|no | Distance from the water surface to the bottom in meters (do not include the unit).
 geographic location (country and/or sea)|no | The country or sea where the sample was taken from. The value **must be** from the [INSDC country list](http://www.insdc.org/country.html).
 environment (biome)|no | [EnvO](http://www.environmentontology.org) biome term in the format 'forest biome [ENVO:01000174]'. [Browse EnvO biome terms at OLS](https://www.ebi.ac.uk/ols/search?q=biome&ontology=envo)
 environment (material)|no | [EnvO](http://www.environmentontology.org) environmental material term in the format 'sea water [ENVO:00002149]'. [Browse EnvO material terms at OLS](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_00010483)
