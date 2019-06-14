@@ -1,1 +1,1 @@
-[Start a molecular Submission via GFBio!](https://www.gfbio.org/data/submit/molecular)
+[Start a molecular Submission via GFBio!](https://www.gfbio.org/submit/molecular)
